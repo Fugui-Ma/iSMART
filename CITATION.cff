@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "iSMART: An Iterative Sampling-and-Regression Technique for Solving Martingale-Based PDEs"
+authors:
+  - family-names: "Li"
+    given-names: "Tiejun"
+  - family-names: "Li"
+    given-names: "Xiaoguang"
+  - family-names: "Ma"
+    given-names: "Fugui"
+year: 2026
+eprint: "2607.29470"
+archive-prefix: "arXiv"
+primary-class: "math.NA"
+doi: "10.48550/arXiv.2607.29470"
+url: "https://arxiv.org/abs/2607.29470"
